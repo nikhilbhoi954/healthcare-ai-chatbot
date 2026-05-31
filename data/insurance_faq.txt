@@ -1,0 +1,48 @@
+Insurance Eligibility and FAQ
+
+Purpose:
+This document provides information about insurance eligibility verification, coverage confirmation, and common insurance-related questions.
+
+Insurance Eligibility Verification:
+- Insurance eligibility can be checked online through the patient portal or by contacting the insurance support team.
+- Patients must provide policy numbers before verification.
+- Verification confirms whether the insurance policy is active and eligible for healthcare services.
+
+Required Information:
+- Full patient name
+- Date of birth
+- Insurance provider name
+- Policy number
+- Member identification number (if applicable)
+
+Coverage Information:
+- Eligibility verification does not guarantee payment of claims.
+- Coverage may vary depending on the healthcare service, treatment type, and insurance plan.
+- Patients are responsible for understanding their plan benefits and limitations.
+
+Co-payments and Deductibles:
+- Patients may be required to pay co-payments at the time of service.
+- Deductibles and out-of-pocket expenses depend on the insurance policy.
+
+Frequently Asked Questions
+
+Q: How can I check if my insurance is active?
+A: Insurance eligibility can be verified online or through the insurance support team using your policy information.
+
+Q: What information is required for verification?
+A: Patients must provide their insurance provider details and policy number.
+
+Q: Does eligibility verification guarantee claim approval?
+A: No. Verification confirms active coverage but does not guarantee claim payment or approval.
+
+Q: Can I receive treatment if my insurance is not verified?
+A: Patients may receive treatment, but they may be responsible for the associated costs until insurance verification is completed.
+
+Q: How often should insurance information be updated?
+A: Patients should update insurance information whenever their coverage changes.
+
+Privacy Notice:
+Insurance information is handled according to patient privacy and confidentiality policies.
+
+Disclaimer:
+This document provides general insurance information and may not reflect the specific terms of every insurance plan.

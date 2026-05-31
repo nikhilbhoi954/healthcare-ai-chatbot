@@ -1,0 +1,43 @@
+Appointment Scheduling Policy
+
+Purpose:
+This policy outlines the procedures for scheduling, rescheduling, and canceling patient appointments.
+
+Appointment Booking:
+- Patients may schedule appointments online, by phone, or in person.
+- Appointment requests are subject to provider availability.
+- New patients may be required to provide identification and insurance information before scheduling.
+
+Appointment Availability:
+- General physician appointments are available Monday through Saturday from 9:00 AM to 6:00 PM.
+- Cardiology appointments are available Monday through Friday.
+- Telehealth consultations are available for eligible patients.
+
+Appointment Confirmation:
+- Patients will receive a confirmation message via SMS or email after booking.
+- Appointment reminders are sent 24 hours before the scheduled visit.
+
+Rescheduling Policy:
+- Patients may reschedule appointments up to 24 hours before the appointment time.
+- Rescheduling requests made less than 24 hours before the appointment may be subject to availability.
+
+Cancellation Policy:
+- Appointments should be canceled at least 24 hours in advance.
+- Repeated missed appointments without notice may result in scheduling restrictions.
+
+Late Arrival Policy:
+- Patients arriving more than 15 minutes late may need to reschedule their appointment.
+- Providers will make reasonable efforts to accommodate late arrivals when possible.
+
+Insurance Verification:
+- Patients are encouraged to verify insurance eligibility before the appointment date.
+- Failure to provide valid insurance information may delay services.
+
+Emergency Appointments:
+- Patients experiencing medical emergencies should contact emergency services immediately rather than scheduling an appointment.
+
+Contact Information:
+For appointment-related assistance, patients may contact the scheduling department during business hours.
+
+Disclaimer:
+Appointment availability and scheduling policies may change based on provider availability and operational requirements.
